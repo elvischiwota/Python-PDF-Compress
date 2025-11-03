@@ -1,7 +1,7 @@
 <img width="1098" height="776" alt="image" src="https://github.com/user-attachments/assets/0488ef79-8c5a-418c-bb5c-e89c39930985" />
 
-# PDF Compress
-This simple, offline-friendly Flask app helps shrink PDF file sizes by downsampling and recompressing embedded images. It is designed to run smoothly even on low-memory machines.
+# PDF Compressor
+This simple, offline friendly Flask app helps shrink PDF file sizes by downsampling and recompressing embedded images. It is designed to run smoothly even on low-memory machines.
 
 ---
 
@@ -23,7 +23,7 @@ Recommended dependency versions are pinned in `requirements.txt`.
 
 ---
 
-## Quick Start (local)
+# Quick Start (Local)
 
    ## 1. Clone
       ```bash
@@ -31,7 +31,7 @@ Recommended dependency versions are pinned in `requirements.txt`.
       cd pdf-compress
       ```
    
-   ## 2. Create & activate venv
+   ## 2. Create and Activate VENV
       ```bash
       python -m venv venv
       ```
@@ -45,7 +45,7 @@ Recommended dependency versions are pinned in `requirements.txt`.
       ```bash
       source venv/bin/activate
       ```
-   ## 3. Install deps
+   ## 3. Install Dependencies
       ```bash
       pip install -r requirements.txt
       ```
