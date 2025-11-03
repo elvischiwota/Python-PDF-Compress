@@ -54,9 +54,11 @@ Recommended dependency versions are pinned in `requirements.txt`.
   ```bash
   python app.py
   ```
+---
 
 ## Open your browser:
 ## http://127.0.0.1:5000
+---
 
 ## How to Use
 - Choose a PDF file.
@@ -64,6 +66,8 @@ Recommended dependency versions are pinned in `requirements.txt`.
 - Set JPEG quality
 - (Optional) Convert to grayscale.
 - Click Compress and download the result.
+
+---
 
 ## Project Structure
 ```bash
