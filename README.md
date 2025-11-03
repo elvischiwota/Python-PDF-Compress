@@ -23,36 +23,49 @@ Recommended dependency versions are pinned in `requirements.txt`.
 
 ---
 
-## 🚀 Quick Start (local)
+## Quick Start (local)
 
-```bash
 # 1) Clone
+```bash
 git clone https://github.com/<your-username>/pdf-compress.git
 cd pdf-compress
+```
 
 # 2) Create & activate venv
+```bash
 python -m venv venv
-# Windows:
-.\venv\Scripts\activate
-# macOS/Linux:
-source venv/bin/activate
+```
 
+# Windows:
+```bash
+.\venv\Scripts\activate
+```
+
+# macOS/Linux:
+```bash
+source venv/bin/activate
+```
 # 3) Install deps
+```bash
 pip install -r requirements.txt
+```
 
 # 4) Run
+```bash
 python app.py
+```
+
 # Open your browser:
 # http://127.0.0.1:5000
 
-**How to Use**
+## How to Use
 - Choose a PDF file.
 - Set Max image side
 - Set JPEG quality
 - (Optional) Convert to grayscale.
 - Click Compress and download the result.
 
-**Project Structure**
+## Project Structure
 bash
 Copy code
 pdf-compress/
