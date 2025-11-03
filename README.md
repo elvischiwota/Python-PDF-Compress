@@ -66,8 +66,7 @@ python app.py
 - Click Compress and download the result.
 
 ## Project Structure
-bash
-Copy code
+```bash
 pdf-compress/
 ├─ app.py                 # Flask server
 ├─ requirements.txt       # Locked deps for reproducible installs
@@ -76,3 +75,4 @@ pdf-compress/
 └─ .github/
    └─ workflows/
       └─ ci.yml           # Optional CI
+```
