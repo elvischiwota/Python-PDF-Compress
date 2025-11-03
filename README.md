@@ -25,38 +25,38 @@ Recommended dependency versions are pinned in `requirements.txt`.
 
 ## Quick Start (local)
 
-# 1) Clone
+## 1) Clone
 ```bash
 git clone https://github.com/<your-username>/pdf-compress.git
 cd pdf-compress
 ```
 
-# 2) Create & activate venv
+## 2) Create & activate venv
 ```bash
 python -m venv venv
 ```
 
-# Windows:
+## Windows:
 ```bash
 .\venv\Scripts\activate
 ```
 
-# macOS/Linux:
+## macOS/Linux:
 ```bash
 source venv/bin/activate
 ```
-# 3) Install deps
+## 3) Install deps
 ```bash
 pip install -r requirements.txt
 ```
 
-# 4) Run
+## 4) Run
 ```bash
 python app.py
 ```
 
-# Open your browser:
-# http://127.0.0.1:5000
+## Open your browser:
+## http://127.0.0.1:5000
 
 ## How to Use
 - Choose a PDF file.
