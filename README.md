@@ -26,29 +26,29 @@ Recommended dependency versions are pinned in `requirements.txt`.
 # Quick Start (Local)
 
    ## 1. Clone
-      ```bash
-      git clone https://github.com/<your-username>/pdf-compress.git
-      cd pdf-compress
-      ```
+   ```bash
+   git clone https://github.com/<your-username>/pdf-compress.git
+   cd pdf-compress
+   ```
    
    ## 2. Create and Activate VENV
-      ```bash
-      python -m venv venv
-      ```
+   ```bash
+   python -m venv venv
+   ```
    
    ## Windows:
-      ```bash
-      .\venv\Scripts\activate
-      ```
+   ```bash
+   .\venv\Scripts\activate
+   ```
    
    ## macOS/Linux:
-      ```bash
-      source venv/bin/activate
-      ```
+   ```bash
+   source venv/bin/activate
+   ```
    ## 3. Install Dependencies
-      ```bash
-      pip install -r requirements.txt
-      ```
+   ```bash
+   pip install -r requirements.txt
+   ```
    
    ## 4. Run
   ```bash
