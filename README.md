@@ -51,9 +51,9 @@ Recommended dependency versions are pinned in `requirements.txt`.
       ```
    
    ## 4. Run
-      ```bash
-      python app.py
-      ```
+  ```bash
+  python app.py
+  ```
 
 ## Open your browser:
 ## http://127.0.0.1:5000
