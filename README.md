@@ -57,7 +57,9 @@ Recommended dependency versions are pinned in `requirements.txt`.
 ---
 
 ## Open your browser:
-## http://127.0.0.1:5000
+```bash
+http://127.0.0.1:5000
+```
 ---
 
 ## How to Use
