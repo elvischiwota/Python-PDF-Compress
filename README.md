@@ -8,7 +8,7 @@ This simple, offline friendly Flask app helps shrink PDF file sizes by downsampl
 ## Features
 - Simple web UI (Flask + Jinja)
 - Real compression for image-heavy PDFs (Pillow)
-- Pure Python: no Ghostscript needed
+- Pure Python
 - Works offline, no API keys
 - Easy to run in a `venv`
 - Ready for CI with GitHub Actions
